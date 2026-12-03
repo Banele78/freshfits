@@ -9,7 +9,7 @@ const categories = [
     name: "Men",
     href: "/men",
     image:
-      "https://freshfits-images.s3.eu-north-1.amazonaws.com/email/men.webp",
+      "https://freshfits.s3.eu-north-1.amazonaws.com/homepage/men.webp",
     description: "Streetwear • Casual • Essentials",
     ariaLabel: "Shop Men's Collection",
   },
@@ -17,7 +17,7 @@ const categories = [
     name: "Women",
     href: "/women",
     image:
-      "https://freshfits-images.s3.eu-north-1.amazonaws.com/email/women.webp",
+      "https://freshfits.s3.eu-north-1.amazonaws.com/homepage/women.webp",
     description: "Trendy • Bold • Local Brands",
     ariaLabel: "Shop Women's Collection",
   },
