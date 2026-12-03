@@ -13,7 +13,7 @@ const FullCollectionImage = () => {
         <div className="relative overflow-hidden rounded-lg shadow-lg">
           {/* Mobile image */}
           <img
-            src="https://freshfits-images.s3.eu-north-1.amazonaws.com/email/heritage-mobile.webp"
+            src="https://freshfits.s3.eu-north-1.amazonaws.com/homepage/heritage-mobile.webp"
             alt="Heritage Collection Mobile"
             className="block lg:hidden w-full h-auto object-contain"
             loading="lazy"
@@ -21,7 +21,7 @@ const FullCollectionImage = () => {
 
           {/* Desktop image */}
           <img
-            src="https://freshfits-images.s3.eu-north-1.amazonaws.com/email/heritage-desktop.webp"
+            src="https://freshfits.s3.eu-north-1.amazonaws.com/homepage/heritage-desktop.webp"
             alt="Heritage Collection Desktop"
             className="hidden lg:block w-full aspect-[16/9] object-cover"
             loading="lazy"
