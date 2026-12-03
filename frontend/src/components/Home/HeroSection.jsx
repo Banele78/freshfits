@@ -9,7 +9,7 @@ const Herosection = () => {
   const [videoLoaded, setVideoLoaded] = useState(false);
   const navigate = useNavigate();
   const HeroVideoAWS =
-    "https://freshfits-images.s3.eu-north-1.amazonaws.com/email/Freshfits_Hero.mp4";
+    "https://freshfits.s3.eu-north-1.amazonaws.com/products/freshfits_hero.mp4";
 
   const handleSelect = (category) => {
     // Navigate to products page with category as URL parameter
