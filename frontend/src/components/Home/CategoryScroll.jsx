@@ -16,28 +16,28 @@ const categories = [
   {
     name: "Tops",
     image:
-      "https://freshfits-images.s3.eu-north-1.amazonaws.com/email/top.webp",
+      "https://freshfits.s3.eu-north-1.amazonaws.com/homepage/top.webp",
   },
   {
     name: "Hoodies",
     image:
-      "https://freshfits-images.s3.eu-north-1.amazonaws.com/email/hoodie.webp",
+      "https://freshfits.s3.eu-north-1.amazonaws.com/homepage/hoodie.webp",
   },
   {
     name: "Bottoms",
     image:
-      "https://freshfits-images.s3.eu-north-1.amazonaws.com/email/bottom.webp",
+      "https://freshfits.s3.eu-north-1.amazonaws.com/homepage/bottom.webp",
   },
 
   {
     name: "Sweaters",
     image:
-      "https://freshfits-images.s3.eu-north-1.amazonaws.com/email/sweater.webp",
+      "https://freshfits.s3.eu-north-1.amazonaws.com/homepage/sweater.webp",
   },
   {
     name: "Accessories",
     image:
-      "https://freshfits-images.s3.eu-north-1.amazonaws.com/email/accessories.webp",
+      "https://freshfits.s3.eu-north-1.amazonaws.com/homepage/accessories.webp",
   },
 ];
 
