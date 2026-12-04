@@ -3,7 +3,7 @@ import axios from "axios";
 
 // ✅ Only for API calls — not for loading JS modules
 const api = axios.create({
-  baseURL: "https://freshfits-api-295348213800.europe-west1.run.app/api", // replace with current ngrok URL
+  baseURL: "https://freshfits.onrender.com/api", // replace with current ngrok URL
   withCredentials: true, // send cookies if needed
   headers: {
     "ngrok-skip-browser-warning": "true", // skips ngrok warning page
