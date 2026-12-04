@@ -23,7 +23,7 @@ public class S3StorageService {
     private final S3Client s3Client;
     private final S3Presigner s3Presigner;
 
-    private static final String BUCKET_NAME = "freshfits-images";
+    private static final String BUCKET_NAME = "freshfits";
     private static final String FOLDER = "products/";
 
 public List<String> uploadImages(List<MultipartFile> files) throws IOException {
